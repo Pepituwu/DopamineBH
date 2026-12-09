@@ -16,11 +16,8 @@ jobs:
       matrix:
         os:
           - ubuntu-24.04
-          - macos-15
           - windows-latest
     runs-on: ${{ matrix.os }}
-    # macOS runner is advisory: known failures in micro-bench and PresentMon sampler tests, do not block merges
-    continue-on-error: ${{ matrix.os == 'macos-15' }}
     steps:
       - uses: actions/checkout@v4
 

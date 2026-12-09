@@ -155,6 +155,7 @@ jobs:
 
   build-macos:
     name: Build macOS Apple Silicon Installer
+    if: false
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
@@ -212,7 +213,7 @@ jobs:
 
   release:
     name: Publish GitHub Release
-    needs: [build-windows, build-linux, build-macos]
+    needs: [build-windows, build-linux]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -225,7 +226,7 @@ jobs:
       - name: Generate SHA-256 checksums
         working-directory: release-assets
         run: |
-          chmod +x DopamineBH-Setup-linux-x86_64 DopamineBH-Updater-linux-x86_64 DopamineBH-Updater-macos-arm64
+          chmod +x DopamineBH-Setup-linux-x86_64 DopamineBH-Updater-linux-x86_64
           sha256sum DopamineBH-Setup-* DopamineBH-Updater-* > SHA256SUMS.txt
           cat SHA256SUMS.txt
 
