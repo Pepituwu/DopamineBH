@@ -5,7 +5,7 @@ use std::io::{self, Read};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 
-pub const DEFAULT_GITHUB_REPO: &str = "Pepituwu/DopamineBH";
+pub const DEFAULT_GITHUB_REPO: &str = "Dopamine-Apostols/Dopamine";
 pub const CRATE_VERSION: &str = env!("CARGO_PKG_VERSION");
 
 const ALLOWED_HTTPS_HOSTS: &[&str] = &[
@@ -719,42 +719,42 @@ mod tests {
               "tag_name": "v0.3.0",
               "name": "DopamineBH Studio v0.3.0",
               "published_at": "2026-11-28T20:00:00Z",
-              "html_url": "https://github.com/Pepituwu/DopamineBH/releases/tag/v0.3.0",
+              "html_url": "https://github.com/Dopamine-Apostols/Dopamine/releases/tag/v0.3.0",
               "body": "Added updater support.",
               "assets": [
                 {
                   "name": "DopamineBH-Setup-x64.exe",
-                  "browser_download_url": "https://github.com/Pepituwu/DopamineBH/releases/download/v0.3.0/DopamineBH-Setup-x64.exe",
+                  "browser_download_url": "https://github.com/Dopamine-Apostols/Dopamine/releases/download/v0.3.0/DopamineBH-Setup-x64.exe",
                   "size": 15000000
                 },
                 {
                   "name": "DopamineBH-Setup-linux-x86_64",
-                  "browser_download_url": "https://github.com/Pepituwu/DopamineBH/releases/download/v0.3.0/DopamineBH-Setup-linux-x86_64",
+                  "browser_download_url": "https://github.com/Dopamine-Apostols/Dopamine/releases/download/v0.3.0/DopamineBH-Setup-linux-x86_64",
                   "size": 16000000
                 },
                 {
                   "name": "DopamineBH-Setup-macos-arm64.dmg",
-                  "browser_download_url": "https://github.com/Pepituwu/DopamineBH/releases/download/v0.3.0/DopamineBH-Setup-macos-arm64.dmg",
+                  "browser_download_url": "https://github.com/Dopamine-Apostols/Dopamine/releases/download/v0.3.0/DopamineBH-Setup-macos-arm64.dmg",
                   "size": 14000000
                 },
                 {
                   "name": "DopamineBH-Updater-windows-x64.exe",
-                  "browser_download_url": "https://github.com/Pepituwu/DopamineBH/releases/download/v0.3.0/DopamineBH-Updater-windows-x64.exe",
+                  "browser_download_url": "https://github.com/Dopamine-Apostols/Dopamine/releases/download/v0.3.0/DopamineBH-Updater-windows-x64.exe",
                   "size": 1200000
                 },
                 {
                   "name": "DopamineBH-Updater-linux-x86_64",
-                  "browser_download_url": "https://github.com/Pepituwu/DopamineBH/releases/download/v0.3.0/DopamineBH-Updater-linux-x86_64",
+                  "browser_download_url": "https://github.com/Dopamine-Apostols/Dopamine/releases/download/v0.3.0/DopamineBH-Updater-linux-x86_64",
                   "size": 1300000
                 },
                 {
                   "name": "DopamineBH-Updater-macos-arm64",
-                  "browser_download_url": "https://github.com/Pepituwu/DopamineBH/releases/download/v0.3.0/DopamineBH-Updater-macos-arm64",
+                  "browser_download_url": "https://github.com/Dopamine-Apostols/Dopamine/releases/download/v0.3.0/DopamineBH-Updater-macos-arm64",
                   "size": 1100000
                 },
                 {
                   "name": "SHA256SUMS.txt",
-                  "browser_download_url": "https://github.com/Pepituwu/DopamineBH/releases/download/v0.3.0/SHA256SUMS.txt",
+                  "browser_download_url": "https://github.com/Dopamine-Apostols/Dopamine/releases/download/v0.3.0/SHA256SUMS.txt",
                   "size": 512
                 }
               ]
@@ -828,8 +828,8 @@ mod tests {
         assert!(!is_newer_version("v0.2.1", "v0.2.1"));
         assert!(!is_newer_version("v0.3.0", "v0.2.9"));
 
-        assert!(validate_https_url("https://github.com/Pepituwu/DopamineBH/releases/download/v0.3.0/DopamineBH-Updater-linux-x86_64").is_ok());
-        assert!(validate_https_url("https://api.github.com/repos/Pepituwu/DopamineBH/releases/latest").is_ok());
+        assert!(validate_https_url("https://github.com/Dopamine-Apostols/Dopamine/releases/download/v0.3.0/DopamineBH-Updater-linux-x86_64").is_ok());
+        assert!(validate_https_url("https://api.github.com/repos/Dopamine-Apostols/Dopamine/releases/latest").is_ok());
         assert!(validate_https_url("http://github.com/evil").is_err());
         assert!(validate_https_url("https://evil.example.com/payload").is_err());
     }

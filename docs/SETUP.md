@@ -103,7 +103,7 @@ When running `DopamineBH-Updater-*` directly from a terminal:
 --root <path>         DopamineBH workspace/install directory (auto-detected if inside repo/default install dir)
 --launcher-bin <path> Active DopamineBH Studio binary to replace after rebuilding
 --tag <tag>           Target GitHub release tag (defaults to latest release)
---repo <owner/repo>   GitHub repository (default: Pepituwu/DopamineBH)
+--repo <owner/repo>   GitHub repository (default: Dopamine-Apostols/Dopamine)
 --skip-deps           Skip checking/installing system, Rust, and .tools/ dependencies
 --skip-pull           Skip pulling git/release source modifications
 --skip-build          Skip rebuilding DopamineBH Studio launcher

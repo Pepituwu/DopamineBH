@@ -252,7 +252,7 @@ jobs:
           - **Linux**: `chmod +x DopamineBH-Setup-linux-x86_64 && ./DopamineBH-Setup-linux-x86_64`
           - **macOS**: Open `DopamineBH-Setup-macos-arm64.dmg` and run `Install DopamineBH Studio.app` (if blocked by Gatekeeper: `xattr -dr com.apple.quarantine "/Volumes/DopamineBH Studio Setup/Install DopamineBH Studio.app"`).
 
-          Open **DopamineBH Studio**, click **Build**, then **Play**. Run any installer with `--help` for headless (`--silent`) flags, or see [docs/SETUP.md](https://github.com/Pepituwu/DopamineBH/blob/main/docs/SETUP.md) for details.
+          Open **DopamineBH Studio**, click **Build**, then **Play**. Run any installer with `--help` for headless (`--silent`) flags, or see [docs/SETUP.md](https://github.com/Dopamine-Apostols/Dopamine/blob/main/docs/SETUP.md) for details.
           EOF
 
       - name: Create or update GitHub Release

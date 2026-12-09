@@ -105,7 +105,7 @@ fn print_help() {
     println!("  --root <path>         DopamineBH workspace/install directory (auto-detected if omitted)");
     println!("  --launcher-bin <path> Active DopamineBH Studio binary to replace after rebuilding");
     println!("  --tag <tag>           Target GitHub release tag (defaults to latest release)");
-    println!("  --repo <owner/repo>   GitHub repository (default: Pepituwu/DopamineBH)");
+    println!("  --repo <owner/repo>   GitHub repository (default: Dopamine-Apostols/Dopamine)");
     println!("  --skip-deps           Skip checking/installing system, Rust, and .tools/ dependencies");
     println!("  --skip-pull           Skip pulling git/release source modifications");
     println!("  --skip-build          Skip rebuilding DopamineBH Studio launcher");
@@ -281,7 +281,7 @@ mod tests {
             "--tag",
             "v0.3.0",
             "--repo",
-            "Pepituwu/DopamineBH",
+            "Dopamine-Apostols/Dopamine",
             "--skip-deps",
             "--rebuild-client",
             "--game",
@@ -299,7 +299,7 @@ mod tests {
             Some(PathBuf::from("/tmp/dbh/dopamine-studio-linux"))
         );
         assert_eq!(o.tag.as_deref(), Some("v0.3.0"));
-        assert_eq!(o.repo, "Pepituwu/DopamineBH");
+        assert_eq!(o.repo, "Dopamine-Apostols/Dopamine");
         assert!(o.skip_deps);
         assert!(o.rebuild_client);
         assert_eq!(o.game_dir, Some(PathBuf::from("/tmp/brawlhalla")));

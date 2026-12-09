@@ -785,7 +785,7 @@ dependencies = [
 
 [[package]]
 name = "dopamine-installer-linux"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "dopamine-launcher-core",
  "eframe",
@@ -794,7 +794,7 @@ dependencies = [
 
 [[package]]
 name = "dopamine-installer-macos"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "dopamine-launcher-core",
  "eframe",
@@ -803,7 +803,7 @@ dependencies = [
 
 [[package]]
 name = "dopamine-installer-windows"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "dopamine-launcher-core",
  "eframe",
@@ -812,7 +812,7 @@ dependencies = [
 
 [[package]]
 name = "dopamine-launcher-core"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "eframe",
  "png",
@@ -822,7 +822,7 @@ dependencies = [
 
 [[package]]
 name = "dopamine-studio-linux"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "dopamine-launcher-core",
  "eframe",
@@ -830,7 +830,7 @@ dependencies = [
 
 [[package]]
 name = "dopamine-studio-macos"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "dopamine-launcher-core",
  "eframe",
@@ -838,7 +838,7 @@ dependencies = [
 
 [[package]]
 name = "dopamine-studio-windows"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "dopamine-launcher-core",
  "eframe",
@@ -846,7 +846,7 @@ dependencies = [
 
 [[package]]
 name = "dopamine-updater"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "dopamine-launcher-core",
  "flate2",

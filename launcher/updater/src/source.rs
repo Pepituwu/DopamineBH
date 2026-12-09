@@ -92,7 +92,7 @@ pub fn pull_modifications(
     allow_dirty: bool,
 ) -> Result<InstalledVersionStamp, String> {
     if root.join(".git").exists() && has_git_binary() {
-        pull_via_git(root, target_tag, allow_dirty)
+        pull_via_git(root, repo, target_tag, allow_dirty)
     } else {
         pull_via_release_tarball(root, repo, target_tag)
     }
@@ -100,6 +100,7 @@ pub fn pull_modifications(
 
 fn pull_via_git(
     root: &Path,
+    repo: &str,
     target_tag: &str,
     allow_dirty: bool,
 ) -> Result<InstalledVersionStamp, String> {
@@ -121,6 +122,15 @@ fn pull_via_git(
             "Git working tree has uncommitted local changes. Commit or stash them before updating (or pass --allow-dirty)."
                 .to_string(),
         );
+    }
+
+    if repo == "Dopamine-Apostols/Dopamine" {
+        if let Ok(url) = run_git(root, &["remote", "get-url", "origin"]) {
+            if url.contains("Pepituwu/DopamineBH") {
+                let new_url = format!("https://github.com/{repo}.git");
+                let _ = run_git(root, &["remote", "set-url", "origin", &new_url]);
+            }
+        }
     }
 
     run_git(root, &["fetch", "--tags", "--prune", "origin"])?;
